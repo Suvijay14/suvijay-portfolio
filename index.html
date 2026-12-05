@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suvijay Mahendru: AI products, built and sold</title>
+<meta name="description" content="Suvijay Mahendru, Forward Deployed Engineer at UC Berkeley. I build AI products end to end, from agents with guardrails and evals to the go-to-market that sells them.">
+<meta property="og:title" content="Suvijay Mahendru: AI products, built and sold">
+<meta property="og:description" content="Forward Deployed Engineer · UC Berkeley SCET · ex-CTO Kapsul · ex-founder Cut the Chaos. Six live products.">
+<meta property="og:image" content="assets/setu.jpg">
+<meta name="theme-color" content="#07070a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23ff7a1a'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='38' fill='%2307070a'>S</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span></span></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+<canvas id="field" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <a href="#top" class="logo"><span class="logo-mark">S</span><span class="mono">suvijay<span class="accent">.</span>build</span></a>
+  <nav class="nav-links">
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#consulting">Consulting</a>
+    <a href="#skills">Skills</a>
+    <a href="#about">About</a>
+  </nav>
+  <div class="nav-right">
+    <span class="clock mono" title="My local time"><i class="dot"></i><span id="clock">SF --:--</span></span>
+    <a href="mailto:sammahendru2002@gmail.com" class="btn btn-solid magnetic">Let's talk</a>
+    <button class="menu-btn" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu" aria-hidden="true">
+  <a href="#work">Work</a><a href="#experience">Experience</a><a href="#consulting">Consulting</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a>
+</div>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-badge reveal"><i class="dot live"></i><span class="mono">Forward Deployed Engineer · UC Berkeley SCET</span></div>
+  <h1 class="hero-title">
+    <span class="line"><span>I build <em>AI products</em></span></span>
+    <span class="line"><span>and the <em>market</em> that</span></span>
+    <span class="line"><span>buys them.</span></span>
+  </h1>
+  <p class="hero-sub reveal">
+    CS engineer turned founder. I ship agents with guardrails and evals, voice AI in Hindi, and full-stack products in
+    days. Then I write the 200 emails and take the calls until someone pays. Ex-CTO of Kapsul, ex-founder of Cut the Chaos,
+    now at UC Berkeley.
+  </p>
+  <div class="hero-cta reveal">
+    <a href="#work" class="btn btn-solid magnetic">See the work <span class="arrow">→</span></a>
+    <a href="https://github.com/Suvijay14" target="_blank" rel="noopener" class="btn btn-ghost magnetic">GitHub</a>
+    <a href="https://www.linkedin.com/in/suvijay-mahendru-a96932230/" target="_blank" rel="noopener" class="btn btn-ghost magnetic">LinkedIn</a>
+  </div>
+
+  <div class="terminal reveal" aria-label="What I'm doing right now">
+    <div class="term-bar"><i></i><i></i><i></i><span class="mono">~/suvijay · now.sh</span></div>
+    <div class="term-body mono" id="term"></div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b data-count="6">0</b><span>live products shipped</span></div>
+    <div class="stat"><b data-count="10000" data-suffix="+">0</b><span>customers on my production NLP agent</span></div>
+    <div class="stat"><b data-count="800" data-suffix="+">0</b><span>students cold-emailed for user research</span></div>
+    <div class="stat"><b data-count="15">0</b><span>days to build Cut the Chaos v1</span></div>
+    <div class="stat"><b data-count="2">0</b><span>peer-reviewed AI publications</span></div>
+    <div class="stat"><b data-count="3">0</b><span>countries built in: India · France · US</span></div>
+  </div>
+  <a href="#manifesto" class="scroll-hint mono" aria-label="Scroll"><span class="mouse"><i></i></span>scroll</a>
+</section>
+
+<!-- ============ MANIFESTO ============ -->
+<section class="manifesto" id="manifesto">
+  <p class="scrub" data-scrub>
+    Most builders stop at the demo. Most sellers never open the code. I do both. I build the agent with
+    <em>guardrails</em> and <em>evals</em>, test it until it breaks, fix it, and then go
+    <em>find the people</em> who need it. Engineering gets you a product. <em>Distribution</em> gets you a company.
+  </p>
+  <div class="tags mono reveal">
+    <span>/agents</span><span>/evals</span><span>/voice-ai</span><span>/rag</span><span>/full-stack</span><span>/gtm</span><span>/outbound</span><span>/0→1</span>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track mono">
+    <span>Python</span><span>TypeScript</span><span>Next.js</span><span>FastAPI</span><span>React</span><span>Supabase</span><span>Groq</span><span>Mistral</span><span>Gemini</span><span>Claude</span><span>Bolna</span><span>Sarvam</span><span>Twilio</span><span>Java</span><span>C++</span><span>Swift</span><span>IoT</span><span>Apollo</span><span>Clay</span><span>Sales Navigator</span>
+    <span>Python</span><span>TypeScript</span><span>Next.js</span><span>FastAPI</span><span>React</span><span>Supabase</span><span>Groq</span><span>Mistral</span><span>Gemini</span><span>Claude</span><span>Bolna</span><span>Sarvam</span><span>Twilio</span><span>Java</span><span>C++</span><span>Swift</span><span>IoT</span><span>Apollo</span><span>Clay</span><span>Sales Navigator</span>
+  </div>
+</div>
+
+<!-- ============ WORK ============ -->
+<section class="section" id="work">
+  <div class="section-head">
+    <div class="eyebrow mono reveal"><span class="accent">[ 01 ]</span><i></i>Selected work</div>
+    <h2 class="split">Six products. <em>All live.</em> Click any of them.</h2>
+    <p class="lead reveal">Every project below is deployed and the code is public. No mockups. Click a screenshot to open the live product.</p>
+  </div>
+
+  <div class="work-grid">
+
+    <article class="project reveal" data-tilt>
+      <a class="project-shot" href="https://setu-beige-beta.vercel.app" target="_blank" rel="noopener"><img src="assets/setu.jpg" alt="Setu landing page" loading="lazy"></a>
+      <div class="project-body">
+        <div class="project-meta mono"><span>01</span><span>Voice AI · Healthcare</span><span>Bolna Buildathon 2026</span></div>
+        <h3>Setu <span class="hindi">सेतु</span></h3>
+        <p>A Hindi voice agent that calls chronic-care patients every day on any basic phone. The patient has to name the pill or its colour, not just say yes. Distress triggers an SMS and a call to the doctor and the family. It has a family dashboard, a hospital portal and an inbound AI receptionist.</p>
+        <ul class="chips mono"><li>Next.js</li><li>Bolna</li><li>Sarvam STT/TTS</li><li>Groq</li><li>Twilio</li><li>Supabase</li></ul>
+        <div class="project-links"><a href="https://setu-beige-beta.vercel.app" target="_blank" rel="noopener" class="link">Live ↗</a><a href="https://github.com/Suvijay14/setu" target="_blank" rel="noopener" class="link">Code ↗</a></div>
+      </div>
+    </article>
+
+    <article class="project reveal" data-tilt>
+      <a class="project-shot" href="https://fairscreen.vercel.app" target="_blank" rel="noopener"><img src="assets/fairscreen.jpg" alt="fairscreen app" loading="lazy"></a>
+      <div class="project-body">
+        <div class="project-meta mono"><span>02</span><span>AI agents · Evals</span><span>Dec 2026</span></div>
+        <h3>fairscreen</h3>
+        <p>A hiring-screening agent you can audit. Every score must quote the resume. Prompt injection and name bias are caught before the model sees the resume, and an eval gate decides when it's safe to ship. Testing on the real model found a 1-in-8 injection failure that the guardrails fixed.</p>
+        <ul class="chips mono"><li>Python</li><li>FastAPI</li><li>Groq</li><li>Evals</li><li>Guardrails</li></ul>
+        <div class="project-links"><a href="https://fairscreen.vercel.app" target="_blank" rel="noopener" class="link">Live ↗</a><a href="https://github.com/Suvijay14/fairscreen" target="_blank" rel="noopener" class="link">Code ↗</a></div>
+      </div>
+    </article>
+
+    <article class="project reveal" data-tilt>
+      <a class="project-shot" href="https://kapsul-one.vercel.app" target="_blank" rel="noopener"><img src="assets/kapsul.jpg" alt="Kapsul landing page" loading="lazy"></a>
+      <div class="project-body">
+        <div class="project-meta mono"><span>03</span><span>EdTech · Co-founder &amp; CTO</span><span>2026</span></div>
+        <h3>Kapsul</h3>
+        <p>An adaptive AI learning platform for higher education. Course files become knowledge maps, and the tutor adapts using cognitive-load theory and the zone of proximal development. Professors get class analytics. I built about 180 FastAPI endpoints with a FR/EN React frontend, and ran it with an active institutional pilot.</p>
+        <ul class="chips mono"><li>React</li><li>FastAPI</li><li>Mistral</li><li>Supabase</li><li>i18n</li></ul>
+        <div class="project-links"><a href="https://kapsul-one.vercel.app" target="_blank" rel="noopener" class="link">Live ↗</a><a href="https://github.com/Suvijay14/Kapsul" target="_blank" rel="noopener" class="link">Code ↗</a></div>
+      </div>
+    </article>
+
+    <article class="project reveal" data-tilt>
+      <a class="project-shot" href="https://athera-main-hazel.vercel.app" target="_blank" rel="noopener"><img src="assets/athera.jpg" alt="Athera landing page" loading="lazy"></a>
+      <div class="project-body">
+        <div class="project-meta mono"><span>04</span><span>Productivity · Architecture lead</span><span>UC Berkeley</span></div>
+        <h3>Athera</h3>
+        <p>A workspace that sets itself up around how small-business owners work. It finds clients in a to-do list, builds structure, drafts overdue follow-ups and spots repeat tasks, and asks before every change. It started as a local-first voice assistant, and I led the architecture through the pivot.</p>
+        <ul class="chips mono"><li>Next.js</li><li>Supabase</li><li>Stripe</li><li>Groq</li><li>Swift (v0)</li></ul>
+        <div class="project-links"><a href="https://athera-main-hazel.vercel.app" target="_blank" rel="noopener" class="link">Live ↗</a><a href="https://github.com/Suvijay14/Athera-main-" target="_blank" rel="noopener" class="link">Code ↗</a></div>
+      </div>
+    </article>
+
+    <article class="project reveal" data-tilt>
+      <a class="project-shot" href="https://ventura-website-ten.vercel.app" target="_blank" rel="noopener"><img src="assets/ventura.jpg" alt="Ventura homepage" loading="lazy"></a>
+      <div class="project-body">
+        <div class="project-meta mono"><span>05</span><span>AI Governance · RegTech</span><span>2026</span></div>
+        <h3>Ventura</h3>
+        <p>An EU AI Act readiness assessment that maps a company's role and use case to the Act's articles and scores the gaps. It also runs a Gemini pipeline that turns a company brief into a consulting-style strategy report with a go / no-go call.</p>
+        <ul class="chips mono"><li>Next.js</li><li>Gemini 2.5</li><li>Supabase</li><li>Resend</li></ul>
+        <div class="project-links"><a href="https://ventura-website-ten.vercel.app" target="_blank" rel="noopener" class="link">Live ↗</a><a href="https://github.com/Suvijay14/Ventura-website" target="_blank" rel="noopener" class="link">Code ↗</a></div>
+      </div>
+    </article>
+
+    <article class="project reveal" data-tilt>
+      <a class="project-shot" href="https://international-finance.vercel.app" target="_blank" rel="noopener"><img src="assets/ifstudy.jpg" alt="IF Study home page" loading="lazy"></a>
+      <div class="project-body">
+        <div class="project-meta mono"><span>06</span><span>EdTech · RAG</span><span>SKEMA</span></div>
+        <h3>IF Study</h3>
+        <p>An exam-prep site I built for my SKEMA International Finance class: 72 story-based lessons, a trap trainer with negative marking, a timed mock exam, a live doubt board, and an AI tutor that answers only from the course slides. Available in English, French and Norwegian.</p>
+        <ul class="chips mono"><li>JavaScript</li><li>RAG</li><li>Groq</li><li>Supabase Realtime</li></ul>
+        <div class="project-links"><a href="https://international-finance.vercel.app" target="_blank" rel="noopener" class="link">Live ↗</a><a href="https://github.com/Suvijay14/international-finance" target="_blank" rel="noopener" class="link">Code ↗</a></div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section class="section" id="why">
+  <div class="section-head">
+    <div class="eyebrow mono reveal"><span class="accent">[ 02 ]</span><i></i>For founders &amp; hiring managers</div>
+    <h2 class="split">Why put me <em>in the room?</em></h2>
+  </div>
+  <div class="why-grid">
+    <div class="why reveal"><span class="why-n mono">01</span><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><h3>Zero to live in days</h3><p>Cut the Chaos went from idea to a working B2B SaaS in about 15 days and landed its first paying client. Every product on this page is deployed.</p></div>
+    <div class="why reveal"><span class="why-n mono">02</span><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg><h3>Agents that fail safely</h3><p>Evidence-backed scoring, injection and bias guardrails, eval gates, and human approval before anything reaches a real person. I test on the real model, not just the demo.</p></div>
+    <div class="why reveal"><span class="why-n mono">03</span><svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3z"/><path d="M19 11a7 7 0 0 1-14 0M12 18v4"/></svg><h3>Voice and multilingual AI</h3><p>Hindi voice agents on feature phones, and FR/EN and Norwegian interfaces. I build for users that most AI products leave out.</p></div>
+    <div class="why reveal"><span class="why-n mono">04</span><svg viewBox="0 0 24 24"><path d="M3 11l18-8-8 18-2-8z"/></svg><h3>GTM that actually sends</h3><p>I run outbound for AI startups myself: building the ICP, scraping lists, writing and sending around 200 emails, and taking the calls. I use Apollo, Clay and Sales Navigator.</p></div>
+    <div class="why reveal"><span class="why-n mono">05</span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Founder mindset</h3><p>Two ventures as founder or CTO, one failed venture I learned from, and a third I'm building now. I know what it costs when nobody buys.</p></div>
+    <div class="why reveal"><span class="why-n mono">06</span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><h3>India · France · US</h3><p>Engineering in India, business school and startups in Paris, venture-building at Berkeley. I'm comfortable in a dev standup and in a client meeting.</p></div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section" id="experience">
+  <div class="section-head">
+    <div class="eyebrow mono reveal"><span class="accent">[ 03 ]</span><i></i>Experience</div>
+    <h2 class="split">Engineer, founder, <em>seller.</em> In that order.</h2>
+  </div>
+  <ol class="timeline">
+    <li class="tl reveal"><div class="tl-when mono">Aug – Nov 2026</div><div class="tl-what"><h3>Business Development Executive <span>· Topit AI</span></h3><p class="tl-where mono">San Francisco Bay Area</p><p>GTM for a taste API that tells marketplaces and brands which images their customers respond to. I run founder outreach, take client calls, and test channels to find the buyer.</p></div></li>
+    <li class="tl reveal"><div class="tl-when mono">2026</div><div class="tl-what"><h3>Outbound &amp; Demo Booking <span>· Covera AI</span></h3><p class="tl-where mono">San Francisco · contract</p><p>Outbound prospecting for a P&amp;C insurance AI startup: mapping the ICP, scraping lists, sending at volume, and booking qualified demos with US independent agencies.</p></div></li>
+    <li class="tl reveal"><div class="tl-when mono">Jul – Dec 2026</div><div class="tl-what"><h3>MSc, Entrepreneurship, Technology &amp; Startup Management <span>· UC Berkeley SCET</span></h3><p class="tl-where mono">Berkeley, CA</p><p>Berkeley Method of Entrepreneurship alongside Berkeley engineering students. Connected Life Challenge Lab (team PureFrame), the Newton Lecture Series, and coursework in AI-assisted product development and technology entrepreneurship.</p></div></li>
+    <li class="tl reveal"><div class="tl-when mono">Apr – Jul 2026</div><div class="tl-what"><h3>Co-founder &amp; CTO <span>· Kapsul</span></h3><p class="tl-where mono">Paris · hybrid</p><p>Architected and built the adaptive learning platform end to end: React, FastAPI, Mistral and Supabase. I cold-emailed 800+ Berkeley students to recruit for user interviews, and supported an institutional pilot.</p></div></li>
+    <li class="tl reveal"><div class="tl-when mono">Feb – Aug 2026</div><div class="tl-what"><h3>Founder &amp; Project Lead <span>· Cut the Chaos</span></h3><p class="tl-where mono">Paris · SKEMA START incubator</p><p>A B2B SaaS for French event agencies, inspired by my father's event agency in India. I built v1 in about 15 days with Next.js and Supabase, won the first paying client, and ran dual-channel outbound to Paris agencies.</p></div></li>
+    <li class="tl reveal"><div class="tl-when mono">Jan – Jun 2025</div><div class="tl-what"><h3>Exchange Student, Engineering Management <span>· EPF Engineering School</span></h3><p class="tl-where mono">France</p><p>A semester of engineering management abroad, my first step from building software towards running projects and teams.</p></div></li>
+    <li class="tl reveal"><div class="tl-when mono">Aug 2024 – Apr 2025</div><div class="tl-what"><h3>Software Intern <span>· LTIMindtree</span></h3><p class="tl-where mono">Noida, India · hybrid</p><p>Built banking solutions for enterprise clients and deployed a production NLP agent for BFSI workflows serving 10,000+ customers, as part of the team bringing generative AI into banking.</p></div></li>
+    <li class="tl reveal"><div class="tl-when mono">Sep 2023 – Sep 2024</div><div class="tl-what"><h3>Technical Lead <span>· Google Developer Student Clubs</span></h3><p class="tl-where mono">Manipal University Jaipur</p><p>Grew the chapter from 0 to 90+ members and led its technical work across machine learning and Python.</p></div></li>
+    <li class="tl reveal"><div class="tl-when mono">2021 – 2025</div><div class="tl-what"><h3>B.Tech, Computer Science <span>· Manipal University Jaipur</span></h3><p class="tl-where mono">Specialisation: IoT &amp; Intelligent Systems</p><p>Specialised in IoT and intelligent systems, programming in Java, C++, Python, Swift and the web. Two peer-reviewed AI publications. Certificates in data science and ML (A+) and data structures and algorithms (9+).</p></div></li>
+  </ol>
+</section>
+
+<!-- ============ CONSULTING ============ -->
+<section class="section" id="consulting">
+  <div class="section-head">
+    <div class="eyebrow mono reveal"><span class="accent">[ 04 ]</span><i></i>Consulting &amp; business projects</div>
+    <h2 class="split">The work behind the <em>work.</em></h2>
+    <p class="lead reveal">Projects from business school and Berkeley where the deliverable was a decision, a strategy or a client outcome, not only code.</p>
+  </div>
+  <div class="consult-grid">
+    <div class="consult reveal"><span class="mono tag">Berkeley · Challenge Lab</span><h3>PureFrame</h3><p>Team venture in UC Berkeley's Connected Life Challenge Lab (ENGIN 183C), built with the Berkeley Method and pitched to the lab.</p></div>
+    <div class="consult reveal"><span class="mono tag">Berkeley · GTM</span><h3>Topit AI channel tests</h3><p>Tested acquisition channels for a consumer-to-B2B taste API: venue photo booths via Instagram DMs, creator collaborations, then founder-led B2B outreach.</p></div>
+    <div class="consult reveal"><span class="mono tag">Client · Content strategy</span><h3>Trading-education creator brand</h3><p>Competitive analysis, YouTube benchmarking, full video scripts and compliance editing for a finance creator, delivered as a ready-to-shoot package.</p></div>
+    <div class="consult reveal"><span class="mono tag">Client · Product scoping</span><h3>Paris group-dining app</h3><p>Scoped a bilingual restaurant-discovery app (Flutter, Gemini menu analysis), wrote the development quotations and the build spec for the founder.</p></div>
+    <div class="consult reveal"><span class="mono tag">RegTech · Research</span><h3>EU AI Act go-to-market</h3><p>Researched the AI Act's roles, risk tiers and deadlines to design Ventura's assessment, and made the call to pause when the legal depth needed outgrew the team.</p></div>
+    <div class="consult reveal"><span class="mono tag">Venture · Post-mortem</span><h3>Computing Citadel</h3><p>A GPU-marketplace venture that failed on founder-market fit and technical complexity. I learned to check founder-market fit before writing code.</p></div>
+    <div class="consult reveal"><span class="mono tag">SKEMA · Negotiation</span><h3>Negotiator's diary</h3><p>A structured negotiation practice and reflection log for SKEMA's Essential Negotiation Skills course: preparation, tactics, and what I'd do differently next time.</p></div>
+    <div class="consult reveal now"><span class="mono tag"><i class="dot live"></i>Now building</span><h3>Bhejo</h3><p>A WhatsApp and social-media AI-agent automation tool for Indian marketing agencies and creators. I'm building the prototype and running the first outreach myself.</p></div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section" id="skills">
+  <div class="section-head">
+    <div class="eyebrow mono reveal"><span class="accent">[ 05 ]</span><i></i>Skills · click a stack</div>
+    <h2 class="split">One person, <em>full stack</em>, both sides.</h2>
+  </div>
+  <div class="skill-tabs mono" role="tablist"></div>
+  <div class="skill-grid"></div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section about" id="about">
+  <div class="about-card reveal">
+    <div class="about-visual" aria-hidden="true">
+      <div class="orbit o1"><i></i></div><div class="orbit o2"><i></i></div><div class="orbit o3"><i></i></div>
+      <div class="about-mono">SM</div>
+      <div class="about-cap mono"><span>SUVIJAY · BERKELEY → BANGALORE</span><span><i class="dot live"></i> OPEN TO WORK</span></div>
+    </div>
+    <div class="about-text">
+      <div class="eyebrow mono"><span class="accent">[ 06 ]</span><i></i>About</div>
+      <h2>Hi, I'm <em>Suvijay.</em></h2>
+      <p>I trained as a computer scientist in India, specialising in IoT and intelligent systems. I shipped a production NLP agent at LTIMindtree, then went to business school in Paris because I kept watching good products die without customers.</p>
+      <p>Since then I've built on both sides: a B2B SaaS that landed a paying client, an AI learning platform as CTO, a Hindi voice agent born from a family loss, and outbound engines for AI startups in San Francisco. Right now I'm at UC Berkeley's SCET, and I'm moving to Bangalore.</p>
+      <p>Outside work: piano, film, screenwriting, and editing reels.</p>
+      <div class="chips mono"><span>UC Berkeley SCET</span><span>SKEMA Paris · MSc</span><span>Manipal · B.Tech CSE</span><span>Ex-CTO Kapsul</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <p class="eyebrow mono reveal center"><span class="accent">[ 07 ]</span><i></i>Contact</p>
+  <h2 class="contact-title split">Let's build something <em>people actually use.</em></h2>
+  <p class="lead center reveal">Open to founding, forward-deployed, product and GTM roles at early-stage AI companies. Bangalore, remote or the Bay Area.</p>
+  <div class="contact-cta reveal">
+    <a href="mailto:sammahendru2002@gmail.com" class="btn btn-solid big magnetic">sammahendru2002@gmail.com</a>
+    <button class="btn btn-ghost big magnetic" id="copy-email" type="button">Copy email</button>
+  </div>
+  <div class="socials mono reveal">
+    <a href="https://www.linkedin.com/in/suvijay-mahendru-a96932230/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="https://github.com/Suvijay14" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="https://fairscreen.vercel.app" target="_blank" rel="noopener">Latest build ↗</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer mono">
+  <span>© <span id="year">2026</span> Suvijay Mahendru</span>
+  <span>Designed &amp; built from scratch: HTML, CSS, vanilla JS. No templates.</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+
+<div class="toast mono" role="status" aria-live="polite"></div>
+<script src="main.js"></script>
+</body>
+</html>
